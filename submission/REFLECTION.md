@@ -9,4 +9,4 @@
 | 5 · Dữ liệu, loss, clip, mask và reward cùng đổi. Có thể kết luận đến đâu và phép đối chứng kế tiếp trên dev là gì? | _(điền)_ |
 | 6 · Nếu dùng verifier yếu để chấm reward khi train, metric nào báo động? Vì sao reward train tăng chưa đủ để kết luận? | _(điền)_ |
 | 7 · Với tác vụ thực tế nào nên chọn RLVR, SFT hoặc DPO? Nêu tín hiệu có thể thu, theo slide 92 bài giảng Day 22. | _(điền)_ |
-| Khai báo AI · Công cụ, phần việc đã dùng, cách kiểm lại hoặc ghi không dùng | _(điền)_ |
+| Khai báo AI · Công cụ, phần việc đã dùng, cách kiểm lại hoặc ghi không dùng | Dùng OpenAI Codex để đọc hướng dẫn, thiết lập và kiểm tra môi trường CP0, triển khai split và calibration ở CP1, triển khai reward và objective, rà soát verifier có sẵn và bổ sung ca kiểm thử hồi quy ở CP2. Kiểm lại bằng `python run.py check CP0`, `python run.py check CP1` và `python run.py check CP2`. |
